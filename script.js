@@ -1,55 +1,65 @@
 // --- НАЛАШТУВАННЯ ДЛЯ ГРИ 1: Перетягни слово до картинки ---
 const dragAndDropPuzzlesData = [
-    { correctWord: "Hello", image: "./Pictures/Привіт.jpg", draggableWord: "Hello" },
-    { correctWord: "Hi", image: "./Pictures/Привіт.jpg", draggableWord: "Hi" },
-    { correctWord: "Good morning", image: "./Pictures/Добрий ранок.jpg", draggableWord: "Good morning" },
-    { correctWord: "Good afternoon", image: "./Pictures/Добрий день.jpg", draggableWord: "Good afternoon" },
-    { correctWord: "Good evening", image: "./Pictures/Добрий вечір.jpg", draggableWord: "Good evening" },
-    { correctWord: "Good night", image: "./Pictures/Добраніч.jpg", draggableWord: "Good night" }
+    { correctWord: "Red", image: "./Pictures/червоний.jpg", draggableWord: "Red" },
+    { correctWord: "Blue", image: "./Pictures/синій.jpg", draggableWord: "Blue" },
+    { correctWord: "Green", image: "./Pictures/зелений.jpg", draggableWord: "Green" },
+    { correctWord: "Yellow", image: "./Pictures/жовтий.jpg", draggableWord: "Yellow" },
+    { correctWord: "Orange", image: "./Pictures/оранжевий.jpg", draggableWord: "Orange" },
+    { correctWord: "Purple", image: "./Pictures/фіолетовий.jpg", draggableWord: "Purple" },
+    { correctWord: "Pink", image: "./Pictures/рожевий.jpg", draggableWord: "Pink" },
+    { correctWord: "Brown", image: "./Pictures/коричневий.jpg", draggableWord: "Brown" },
+    { correctWord: "Black", image: "./Pictures/чорний.jpg", draggableWord: "Black" },
+    { correctWord: "White", image: "./Pictures/білий.jpg", draggableWord: "White" },
+    { correctWord: "Gray", image: "./Pictures/сірий.jpg", draggableWord: "Gray" }
 ];
 
 // --- НАЛАШТУВАННЯ ДЛЯ ГРИ 2: Склади слово з літер ---
 const letterPuzzlesData = [
-    { phrase: "How are you", image: "./Pictures/як твої справи.jpg" },
-    { phrase: "I'm good", image: "./Pictures/добре.jpg" },
-    { phrase: "I'm happy", image: "./Pictures/щасливий.jpg" },
-    { phrase: "I'm great", image: "./Pictures/чудово.jpg" },
-    { phrase: "I'm sad", image: "./Pictures/сумний.jpg" },
-    { phrase: "I'm tired", image: "./Pictures/втомлений.jpg" },
-    { phrase: "I'm hungry", image: "./Pictures/голодний.jpg" }
+    { phrase: "Father", image: "./Pictures/тато.jpg" },
+    { phrase: "Mother", image: "./Pictures/мама.jpg" },
+    { phrase: "Sister", image: "./Pictures/сестра.jpg" },
+    { phrase: "Brother", image: "./Pictures/брат.jpg" },
+    { phrase: "Uncle", image: "./Pictures/дядько.jpg" },
+    { phrase: "Aunt", image: "./Pictures/тітка.jpg" },
+    { phrase: "Grandmother", image: "./Pictures/бабуся.jpg" },
+    { phrase: "Grandfather", image: "./Pictures/дідусь.jpg" }
 ];
-
-
 // Зображення для каруселі
 const carouselImages = [
-    { src: "./Pictures/Hello.jpg", alt: "Привітання Hello" },
-    { src: "./Pictures/Hi.jpg", alt: "Привітання Hi" },
-    { src: "./Pictures/Good morning.jpg", alt: "Привітання Good Morning" },
-    { src: "./Pictures/Good afternoon.jpg", alt: "Привітання Good Afternoon" },
-    { src: "./Pictures/Good evening.jpg", alt: "Привітання Good Evening" },
-    { src: "./Pictures/Good night.jpg", alt: "Привітання Good night" }
+    { src: "./Pictures/red.jpg", alt: "Red" },
+    { src: "./Pictures/blue.jpg", alt: "Blue" },
+    { src: "./Pictures/green.jpg", alt: "Green" },
+    { src: "./Pictures/yellow.jpg", alt: "Yellow" },
+    { src: "./Pictures/orange.jpg", alt: "Orange" },
+    { src: "./Pictures/purple.jpg", alt: "Purple" },
+    { src: "./Pictures/pink.jpg", alt: "Pink" },
+    { src: "./Pictures/brown.jpg", alt: "Brown" },
+    { src: "./Pictures/black.jpg", alt: "Black" },
+    { src: "./Pictures/white.jpg", alt: "White" },
+    { src: "./Pictures/gray.jpg", alt: "Gray" }
 ];
-
-// Зображення для каруселі
+// Зображення для каруселі  2
 const carouselImages2 = [
-    { src: "./Pictures/How are you.jpg", alt: "How are you" },
-    { src: "./Pictures/good.jpg", alt: "good" },
-    { src: "./Pictures/happy.jpg", alt: "happy" },
-    { src: "./Pictures/great.jpg", alt: "great" },
-    { src: "./Pictures/sad.jpg", alt: "sad" },
-    { src: "./Pictures/tired.jpg", alt: "tired" },
-    { src: "./Pictures/hungry.jpg", alt: "hungry" }
+    { src: "./Pictures/father.jpg", alt: "Father" },
+    { src: "./Pictures/mother.jpg", alt: "Mother" },
+    { src: "./Pictures/sister.jpg", alt: "Sister" },
+    { src: "./Pictures/brother.jpg", alt: "Brother" },
+    { src: "./Pictures/uncle.jpg", alt: "Uncle" },
+    { src: "./Pictures/aunt.jpg", alt: "Aunt" },
+    { src: "./Pictures/grandmother.jpg", alt: "Grandmother" },
+    { src: "./Pictures/grandfather.jpg", alt: "Grandfather" }
 ];
 
 // --- НАЛАШТУВАННЯ ДЛЯ ГРИ 3: ВПІЗНАЙ СЛОВО НА СЛУХ (АУДІО-ГРА) ---
 const audioPuzzlesData = [
-    { word: "I'm great", audio: "./Audio/great.mp3" },
-    { word: "I'm sad", audio: "./Audio/sad.mp3" },
-    { word: "I'm happpy", audio: "./Audio/happy.mp3" },
-    { word: "I'm hungry", audio: "./Audio/hungry.mp3" },
-    { word: "I'm tired", audio: "./Audio/tired.mp3" },
-    { word: "How are you", audio: "./Audio/how are you.mp3" },
-    { word: "I'm good", audio: "./Audio/good.mp3" },
+    { word: "Mother", audio: "./Audio/mother.mp3" },
+    { word: "Father", audio: "./Audio/father.mp3" },
+    { word: "Brother", audio: "./Audio/brother.mp3" },
+    { word: "Sister", audio: "./Audio/sister.mp3" },
+    { word: "Grandmother", audio: "./Audio/grandmother.mp3" },
+    { word: "Grandfather", audio: "./Audio/grandfather.mp3" },
+    { word: "Aunt", audio: "./Audio/aunt.mp3" },
+    { word: "Uncle", audio: "./Audio/uncle.mp3" }
 ];
 
 
@@ -113,20 +123,23 @@ function createDragAndDropPuzzle(puzzleData, index) {
     const puzzleWrapper = document.createElement('div');
     puzzleWrapper.id = puzzleId;
     puzzleWrapper.className = "bg-white p-3 rounded-lg shadow-md flex flex-col items-center relative flex-grow-0 flex-shrink-0 w-[calc(33.33%-1.066rem)] min-w-[180px]";
-    puzzleWrapper.innerHTML = `
-        <img src="${imagePath}" alt="Зображення для слова ${correctWord}" class="w-28 h-28 object-cover rounded-md shadow-sm mb-3"> 
-        
-        <div class="word-drop-zone w-full h-16 flex justify-center items-center border-2 border-dashed border-gray-300 rounded-md text-lg font-bold text-gray-500 overflow-hidden">
-            <span class="placeholder text-sm">Перетягніть слово сюди</span>
-        </div>
-        
-        <div class="mt-3">
-            <button id="check-btn-drag-${index}" class="w-full bg-sky-500 text-white font-bold py-1.5 px-3 rounded-md hover:bg-sky-600 transition-colors duration-300 disabled:bg-slate-300 text-sm">
-                Перевірити
-            </button>
-            <p id="message-drag-${index}" class="mt-1 h-4 text-center text-xs font-medium"></p>
-        </div>
-    `;
+puzzleWrapper.innerHTML = `
+        <img src="${imagePath}" alt="Зображення для слова ${correctWord}" class="imagesize w-28 h-28 rounded-md shadow-sm mb-3"> 
+    </div>
+
+    <div class="word-drop-zone w-full h-15 flex justify-center items-center border-2 border-dashed border-gray-300 rounded-md text-xl font-bold text-gray-500 overflow-hidden">
+        <span class="placeholder text-sm">Перетягніть слово сюди</span>
+    </div>
+    
+    <div class="mt-3">
+        <button id="check-btn-drag-${index}" class="w-full bg-sky-500 text-white font-bold py-1.5 px-3 rounded-md hover:bg-sky-600 transition-colors duration-300 disabled:bg-slate-300 text-sm">
+            Перевірити
+        </button>
+        <p id="message-drag-${index}" class="mt-1 h-4 text-center text-xs font-medium"></p>
+    </div>
+`;
+
+
     puzzlesContainerDragAndDrop.appendChild(puzzleWrapper);
     
     const wordDropZone = puzzleWrapper.querySelector('.word-drop-zone');
@@ -279,11 +292,6 @@ function checkWordDropResult(correctWord, wordDropZone, messageEl, checkBtn) {
     }
 }
 
-/////////////////////////////////////////////////// --- ПЕРЕТЯГНИ СЛОВО ДО КАРТИНКИ 1.2 --- //////////////////////////////////////////
-
-
-
-
 
 //////////////////////////////////////////////////////// --- ФУНКЦІЇ ДЛЯ ГРИ 2: Склади слово з літер ---//////////////////////////////////////
 
@@ -296,19 +304,20 @@ function createLetterPuzzle(phrase, imagePath, index) {
     puzzleWrapper.id = puzzleId;
     puzzleWrapper.className = "bg-white p-6 md:p-8 rounded-2xl shadow-lg flex flex-col items-center";
 
-    puzzleWrapper.innerHTML = `
-        <img src="${imagePath}" alt="Зображення для слова ${phrase}" class="w-32 h-32 md:w-40 md:h-40 object-cover rounded-lg mb-6 shadow-md">
-        
-        <div id="word-container-letters-${index}" class="flex justify-center items-center flex-wrap gap-2 mb-6 min-h-[60px]"></div>
-        <div class="w-full h-px bg-slate-200 my-6"></div>
-        <div id="letters-container-letters-${index}" class="flex justify-center flex-wrap gap-2 min-h-[60px]"></div>
-        <div class="mt-6">
-            <button id="check-btn-letters-${index}" class="w-full bg-sky-500 text-white font-bold py-3 px-4 rounded-lg hover:bg-sky-600 transition-colors duration-300 disabled:bg-slate-300">
-                Перевірити
-            </button>
-            <p id="message-letters-${index}" class="mt-1 h-4 text-center text-xs font-medium"></p>
-        </div>
-    `;
+puzzleWrapper.innerHTML = `
+    <img src="${imagePath}" alt="Зображення для слова ${phrase}" class="imagesize w-50 h-60 rounded-lg mb-6 shadow-md object-cover">
+    
+    <div id="word-container-letters-${index}" class="flex justify-center items-center flex-wrap gap-2 mb-6 min-h-[60px]"></div>
+    <div class="w-full h-px bg-slate-200 my-6"></div>
+    <div id="letters-container-letters-${index}" class="flex justify-center flex-wrap gap-2 min-h-[60px]"></div>
+    <div class="mt-6">
+        <button id="check-btn-letters-${index}" class="w-full bg-sky-500 text-white font-bold py-3 px-4 rounded-lg hover:bg-sky-600 transition-colors duration-300 disabled:bg-slate-300">
+            Перевірити
+        </button>
+        <p id="message-letters-${index}" class="mt-1 h-4 text-center text-xs font-medium"></p>
+    </div>
+`;
+
     puzzlesContainerLetters.appendChild(puzzleWrapper);
     
     const wordContainer = document.getElementById(`word-container-letters-${index}`);
@@ -471,6 +480,10 @@ function checkLetterResult(correctWord, wordContainer, messageEl, checkBtn) {
 }
 
 
+
+////////////////////////////////////////////// --- ФУНКЦІЇ ДЛЯ ГРИ 3: ВПІЗНАЙ СЛОВО НА СЛУХ (АУДІО-ГРА) ---///////////////////////////////////////
+
+
 // --- ФУНКЦІЇ ДЛЯ ГРИ 3: ВПІЗНАЙ СЛОВО НА СЛУХ (АУДІО-ГРА) ---
 
 // Функція для додавання слухачів Drag & Drop до зони скидання
@@ -503,7 +516,7 @@ function addAudioDropZoneListeners(dropZone) {
             if (existingWordInDropZone) {
                 document.getElementById('word-bank').appendChild(existingWordInDropZone);
                 existingWordInDropZone.classList.remove('audio-dropped-word', 'correct-word-box', 'incorrect-word-box');
-                existingWordInDropZone.classList.add('bg-blue-300', 'hover:bg-blue-400', 'text-white');
+                existingWordInDropZone.classList.add('bg-blue-500', 'hover:bg-blue-400', 'text-white');
                 existingWordInDropZone.draggable = true;
                 addAudioDraggableWordListeners(); // Повторно додаємо слухачів
             }
@@ -523,7 +536,7 @@ function addAudioDropZoneListeners(dropZone) {
                 // Видаляємо класи результату з елемента, якщо вони були
                 if (draggedWordElement.classList.contains('correct-word-box') || draggedWordElement.classList.contains('incorrect-word-box')) {
                     draggedWordElement.classList.remove('correct-word-box', 'incorrect-word-box');
-                    draggedWordElement.classList.add('bg-blue-300', 'hover:bg-blue-400', 'text-white');
+                    draggedWordElement.classList.add('bg-blue-400', 'hover:bg-blue-600', 'text-white');
                 }
                 
                 // Якщо кнопка перевірки була вимкнена, увімкнути її, якщо слово замінено
@@ -573,7 +586,7 @@ function checkAudioGameResult(correctWord, dropZone, messageEl, checkBtn, playBt
         dropZone.classList.remove('incorrect');
         checkBtn.disabled = true; 
         playBtn.disabled = true; 
-        droppedWordElement.classList.remove('bg-blue-300', 'hover:bg-blue-400', 'text-white', 'incorrect-word-box'); 
+        droppedWordElement.classList.remove('bg-blue-400', 'hover:bg-blue-600', 'text-white', 'incorrect-word-box'); 
         droppedWordElement.classList.add('correct-word-box'); 
         droppedWordElement.draggable = false; 
         droppedWordElement.style.cursor = 'default'; // Змінюємо курсор
@@ -590,14 +603,14 @@ function checkAudioGameResult(correctWord, dropZone, messageEl, checkBtn, playBt
         messageEl.className = "mt-1 h-4 text-center text-xs font-medium text-red-500";
         dropZone.classList.add('incorrect');
         dropZone.classList.remove('correct');
-        droppedWordElement.classList.remove('bg-blue-300', 'hover:bg-blue-400', 'text-white', 'correct-word-box');
+        droppedWordElement.classList.remove('bg-blue-400', 'hover:bg-blue-600', 'text-white', 'correct-word-box');
         droppedWordElement.classList.add('incorrect-word-box'); 
         
         setTimeout(() => {
             dropZone.innerHTML = `<span class="placeholder text-sm font-normal text-gray-400">Перетягніть слово сюди</span>`;
             dropZone.classList.remove('incorrect');
             droppedWordElement.classList.remove('incorrect-word-box', 'opacity-50', 'audio-dropped-word'); 
-            droppedWordElement.classList.add('bg-blue-300', 'hover:bg-blue-400', 'text-white'); 
+            droppedWordElement.classList.add('bg-blue-400', 'hover:bg-blue-600', 'text-white'); 
             audioWordBank.appendChild(droppedWordElement); 
             droppedWordElement.draggable = true; 
             droppedWordElement.style.cursor = 'grab'; // Повернути курсор
@@ -612,19 +625,19 @@ function createAudioPuzzleBlock(puzzleData, index) {
     
     const dropZoneWrapper = document.createElement("div");
     dropZoneWrapper.id = `audio-puzzle-${index}`;
-    dropZoneWrapper.className = "bg-white p-4 rounded-lg shadow-md flex flex-col items-center relative min-w-[180px]";
+    dropZoneWrapper.className = "bg-white p-6 rounded-lg shadow-md flex flex-col items-center relative min-w-[200px]";
     dropZoneWrapper.dataset.correct = puzzleData.word; 
 
     dropZoneWrapper.innerHTML = `
         <audio src="${puzzleData.audio}" id="audio-${index}" class="hidden"></audio>
         <button id="play-btn-audio-${index}" class="bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-full mb-4 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-opacity-50">
-            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"></path></svg>
+            <svg class="w-9 h-9" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM9.555 7.168A1 1 0 008 8v4a1 1 0 001.555.832l3-2a1 1 0 000-1.664l-3-2z" clip-rule="evenodd"></path></svg>
         </button>
-        <div class="audio-drop-zone w-full h-16 flex justify-center items-center border-2 border-dashed border-gray-300 rounded-md text-base font-bold text-gray-500 overflow-hidden">
+        <div class="audio-drop-zone w-full h-14 flex justify-center items-center border-2 border-dashed border-gray-300 rounded-md text-base font-bold text-gray-500 overflow-hidden mb-4">
             <span class="placeholder text-sm font-normal text-gray-400">Перетягніть слово сюди</span>
         </div>
         <div class="mt-2 w-full">
-            <button id="check-btn-audio-${index}" class="w-full bg-sky-500 text-white font-bold py-1.5 px-3 rounded-md hover:bg-sky-600 transition-colors duration-300 disabled:bg-slate-300 text-xs">
+            <button id="check-btn-audio-${index}" class="w-full bg-sky-500 text-white font-bold py-3 px-6 rounded-md hover:bg-sky-600 transition-colors duration-300 disabled:bg-slate-300 text-xs">
                 Перевірити
             </button>
             <p id="message-audio-${index}" class="mt-1 h-4 text-center text-xs font-medium"></p>
@@ -655,7 +668,7 @@ function createAudioGameWordBank() {
     shuffleArray([...audioPuzzlesData]).forEach(({ word }) => {
         const wordEl = document.createElement("div");
         wordEl.textContent = word;
-        wordEl.className = "audio-draggable-word bg-blue-300 hover:bg-blue-400 text-white font-bold py-2 px-4 rounded-lg cursor-grab active:cursor-grabbing transition-transform duration-100 ease-out";
+        wordEl.className = "audio-draggable-word bg-blue-300 hover:bg-blue-400 text-blue-800 font-bold py-2 px-4 rounded-lg cursor-grab active:cursor-grabbing transition-transform duration-100 ease-out";
         wordEl.setAttribute("draggable", true);
         wordEl.dataset.word = word; 
         audioWordBank.appendChild(wordEl);
@@ -666,9 +679,7 @@ function createAudioGameWordBank() {
 
 
 
-
-
-// --- ФУНКЦІЇ КАРУСЕЛІ ---
+//////////////////////////////////////////////////// --- ФУНКЦІЇ КАРУСЕЛІ ---////////////////////////////////////////////////
 
 /** Ініціалізує карусель: створює слайди та точки */
 function initializeCarousel() {
@@ -778,22 +789,22 @@ function showSlide2(index) {
 
 
 function nextSlide2() {
-    showSlide2(currentSlide2 + 1); // ✅ ПРАВИЛЬНО
+    showSlide2(currentSlide2 + 1);
 }
 
 function prevSlide2() {
-    showSlide2(currentSlide2 - 1); // ✅ ПРАВИЛЬНО
+    showSlide2(currentSlide2 - 1);
 }
 
 function startCarouselAutoPlay2() {
-    stopCarouselAutoPlay2(); // ✅ правильна назва
+    stopCarouselAutoPlay2();
     carouselInterval2 = setInterval(() => {
         nextSlide2();
     }, 4000);
 }
 
 function stopCarouselAutoPlay2() {
-    clearInterval(carouselInterval2); // ✅ правильна змінна
+    clearInterval(carouselInterval2);
 }
 
 
@@ -826,9 +837,4 @@ document.addEventListener('DOMContentLoaded', () => {
             initializeCarousel2();
     carouselPrevBtn2.addEventListener('click', prevSlide2); 
     carouselNextBtn2.addEventListener('click', nextSlide2);
-
-    //     createDraggableWords2();
-    // dragAndDropPuzzlesData2.forEach((data, index) => {
-    //     createDragAndDropPuzzle2(data, index);
-    // });
 });
